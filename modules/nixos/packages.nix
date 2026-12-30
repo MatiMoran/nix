@@ -49,6 +49,7 @@
         unar
         ungoogled-chromium
         unzip
+        vectorcraft
         vlc
         vscode
         xclip
