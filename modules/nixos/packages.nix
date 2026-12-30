@@ -35,6 +35,7 @@
         obsidian
         opencode
         pavucontrol
+        photocraft
         picom
         pulseaudio
         python3
