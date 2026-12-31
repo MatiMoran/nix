@@ -41,7 +41,7 @@
         python3
         qbittorrent
         rclone
-        redshift
+        gammastep
         ripgrep
         rofi
         sox
